@@ -1,8 +1,7 @@
-<div>
-    <h1>
-        Commands git
-    </h1>
-</div>
+
+## Commands git
+    
+
 
 ## git help
 ```shell
@@ -13,11 +12,11 @@
   --version =
     { ver la version del git}
 ```
-    $ git config --global alias.l "log" =
+## git config --global alias.l "log" =
     {crea un alias para usar los
     commands mas rapido }
 
-    $ git config =
+## git config =
     {muestra las configuracions
     [-l] user configuration characteristics
     [--global] use global config file
@@ -25,40 +24,42 @@
     [user.email "Angelmantilla26@gmail.com]
     git email}
 
-    $ git init =
+## git init =
     {iniciar un repositorio}
 
-    $ git clone =
+## git clone =
     {clonar un repositorio}
 
-    $ git add README.md =
+## git add README.md =
     {agregar un archivo al especifico
     al repositorio
     [.][-A][--all] agregar todos
     [*.md]*agregar un y tipo de
     archivo al repositorio}
 
-    $ git reset =
+## git reset =
     {reiciar el git
     [nombre.md] quitar un archivo del repositorio
     [--soft id] se ubica en el historico
     de el commit sin borrar nada
     [--hard id] se mueve al punto dl commit del id}
 
-    $ git --mixed id =
+## git --mixed id =
     {se ubica en el historico del commit pero
     borrando todos los commit de hay en adelante}
 
-    $ git revest =
+## git revest =
     {retrocede los cambios de un commit
     [--no-commit] retocede los cambios pero sin
     dejar un commit de registro}
 
-    $ git status =
+## git status =
     {muestra el estado actual de los archivos}
 
-    $ git diff =
-    {muestra los cambios entre commit
+## git diff =
+ 
+***
+   {muestra los cambios entre commit
     [HEAD~num HEAD]numero del commit para
     comparar contando del ultimo (q para salir)}
 
@@ -119,34 +120,36 @@ git mv [-v] [-f] [-n] [-k] [-r] <source> ... <destination directory>
     {para borrar un archivo
     [--cached] lo borra del cache2}
 
-    $ git branch nuevaRama =
+## git branch nuevaRama =
     {crea una difurcación del proyecto
     [-d nuevaRama] para eliminar una rama}
 
-    $ git tag Version_1.0.0 =
+## git tag Version_1.0.0 =
     {[version_1.0.0] crea una etiqueta}
     [-a verision_1.0.0 id -m "version inicial"]
     crea una etiqueta y se le agrega un mensaje sin
     no pones el id se ubica en la ultima locacion
     [-d nameTag] elimina la etiqueta}
 
-    $ git remote =
+## git remote =
     {[add origin https://github.com/JIN26/Plazi.git]
     agrega la ruta de destino
     [set-url] cambiar la url}
 
-    $ git push =
+## git push =
     {[-u origin master] se sube en la rama master}
 
-    $ git pull =
+## git pull =
     {unir ramificaiones en diferentes
     puntos del proyecto
     [origin master --allow-unrelated-histories]
     fuciona conflictos de diferencia de commit}
 
-    $ git fetch =
+## git fetch =
     {actualiza el repositorio local
     con el del servidor}
 
-    * git switch =
+ ## git switch =
     {[-] cambia la ultima accion ejecutada}
+
+***
