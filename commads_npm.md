@@ -33,14 +33,18 @@ desinstalar el paquete nombrado
 nota: se suele usar el comando 
 rm -rf node_modules/
 y luego instalar todo de nuevo para tener un proyecto mas limpio
-```## npm run 
+```
+## npm run 
 ```shell
-[personalizable]se puede crear comandos en package.js
-[build]se ven los archivos instalados
-[build --dd] un detalle completo y posibles fallas
-```## npm ci
+ [personalizable]se puede crear comandos en package.js
+ [build]se ven los archivos instalados
+ [build --dd] un detalle completo y posibles fallas
+```
+## npm ci
 ```shell
-compara package.js con package-lock.js
-```## npx create-react-app
+ compara package.js con package-lock.js
+```
+## npx create-react-app
 ```shell
 [repositorio] se activa el package react
+```
