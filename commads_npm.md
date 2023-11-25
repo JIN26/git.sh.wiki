@@ -48,6 +48,18 @@ y luego instalar todo de nuevo para tener un proyecto mas limpio
 ```shell
  enlace local del paquete creado
 ```
+## npm adduser
+```shell
+ ingresar a tu usuario de npm
+```
+## npm version 1.1.0
+```shell
+ actualizacion de la version del paquete local
+```
+## npm publish
+```shell
+ publicar el codigo en npm y volverlo global
+```
 ## npx create-react-app
 ```shell
 [repositorio] se activa el package react
