@@ -44,6 +44,10 @@ y luego instalar todo de nuevo para tener un proyecto mas limpio
 ```shell
  compara package.js con package-lock.js
 ```
+## npm link
+```shell
+ enlace local del paquete creado
+```
 ## npx create-react-app
 ```shell
 [repositorio] se activa el package react
