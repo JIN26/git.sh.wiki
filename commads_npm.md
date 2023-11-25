@@ -1,6 +1,7 @@
-## npm init package
+## npm init 
 ```shell
  iniciar los paquetes de npm en el proyecto
+ [-y] pone la configuracion por defecto del git
 ```
 ## npm install 
 ```shell
