@@ -73,12 +73,14 @@
  [rama] te ubica en la rama de tu proyecto
  [-b nuevaRama] crea y te ubica en la nueva rama
 ```
-## git merge nuevaRama 
+## git merge 
 ```shell
- para unir una rama con el proyecto principal
+ [nuevaRama] para unir una rama con el proyecto principal
  (cuando no existe conflicto)
+ [origin nuevaRama --allow-unrelated-histories]
+ (cuando exite un conflicto o las historias no son compatibles)
 ```
-## git log =
+## git log 
 ```shell
  registro de commit
  [--stat]muestra los cambios expecificos
@@ -164,6 +166,5 @@
 ## git switch =
 ```shell
  [-] cambia la ultima accion ejecutada
-```shell
-
+```
 ***
